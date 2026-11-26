@@ -1,5 +1,5 @@
 // ログイン クエスト（Claude版）— 一度開けば、通信が切れても開けるようにする（つながるときは常に最新を取る）
-const CACHE = 'lq-claude-4a342c9f45';
+const CACHE = 'lq-claude-a46ad307e7';
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png", "./day1/", "./day1/index.html", "./day2/", "./day2/index.html"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
